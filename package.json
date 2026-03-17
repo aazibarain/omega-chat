@@ -1,0 +1,21 @@
+{
+  "name": "omega",
+  "version": "1.0.0",
+  "description": "This workspace contains a **Next.js** frontend and a **Node.js + Socket.IO** backend for a simple anonymous 1-to-1 chat app.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently -k \"npm:start --prefix client\" \"npm:dev --prefix server\"",
+    "dev:client": "npm start --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix client",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
